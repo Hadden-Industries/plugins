@@ -41,4 +41,7 @@ If recovery identifies a matching created commit, preserve it and continue only 
 If it proves no commit was created, follow the returned permitted next action.
 Never repeat a known or unknown commit transition.
 
-Child stdout/stderr is bounded in the envelope. Use the complete hashed failure-log pointer only when diagnosis needs omitted bytes; do not print an unbounded log into the conversation. `transaction compact` removes known-safe transient bulk while preserving the durable report, message hash, journals, and detail-query state. Exact `transaction purge` is allowed only for a helper-confirmed safe terminal attempt or explicit abandonment before commit; it refuses pending/unknown mutations and path-link substitutions.
+Child stdout/stderr is bounded in the envelope.
+Use the complete hashed failure-log pointer only when diagnosis needs omitted bytes; do not print an unbounded log into the conversation.
+`transaction compact` removes known-safe transient bulk while preserving the durable report, message hash, journals, and detail-query state.
+Exact `transaction purge` is allowed only for a helper-confirmed safe terminal attempt or explicit abandonment before commit; it refuses pending/unknown mutations and path-link substitutions.

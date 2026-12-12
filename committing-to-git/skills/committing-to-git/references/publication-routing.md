@@ -102,7 +102,10 @@ Starting preparation, creating a commit, reaching publication, or elapsed time a
 
 With `--task-id`, a supported context returns `feasibility.discoveryEvidence`.
 Retain the witnessed result privately in task evidence and supply that JSON through `--prior-discovery` with the same task ID.
-The helper compares the binding and native configuration/environment fingerprint, refreshes API identity, and reuses unchanged policy without credential access. A changed binding invalidates reuse; it does not automatically repeat identity collection. The receipt's integrity digest detects accidental edits, not authorship. Never manufacture a receipt or accept an arbitrary file/account assertion as authenticated evidence.
+The helper compares the binding and native configuration/environment fingerprint, refreshes API identity, and reuses unchanged policy without credential access.
+A changed binding invalidates reuse; it does not automatically repeat identity collection.
+The receipt's integrity digest detects accidental edits, not authorship.
+Never manufacture a receipt or accept an arbitrary file/account assertion as authenticated evidence.
 The fingerprint cannot detect credential-store rotation, SSH agent key changes, or server policy changes: known or suspected changes invalidate the relevant evidence.
 No file is written by preflight.
 
@@ -133,9 +136,12 @@ Classic actor-specific restrictions remain unresolved until relevant native prov
 HTTPS collection uses native Git with the single configured GCM helper to select an existing credential noninteractively.
 A short-lived worker verifies that credential with GitHub `/user` and reads repository permission metadata using the same credential.
 The credential stays in worker memory; raw credential output, provider bodies and native errors are never returned.
-Unknown helper chains, HTTP overrides, login requirements and unsupported environment/configuration remain unavailable. GCM account lists and credential usernames are not authentication proof. No browser login, credential/configuration write, tool installation or push probe is authorized by this command.
+Unknown helper chains, HTTP overrides, login requirements and unsupported environment/configuration remain unavailable.
+GCM account lists and credential usernames are not authentication proof.
+No browser login, credential/configuration write, tool installation or push probe is authorized by this command.
 
-The initial SSH lane supports default native OpenSSH on non-Windows hosts without user/system SSH config files or Git SSH wrappers. It requires existing host trust, disables interaction/forwarding/host-key updates, and recognizes GitHub's authenticated greeting with exit status 1.
+The initial SSH lane supports default native OpenSSH on non-Windows hosts without user/system SSH config files or Git SSH wrappers.
+It requires existing host trust, disables interaction/forwarding/host-key updates, and recognizes GitHub's authenticated greeting with exit status 1.
 Deploy-key greetings are repository principals, not user accounts.
 Configured aliases, proxies, Windows executable-selection ambiguity and other unqualified contexts remain unavailable rather than approximating Git's transport.
 These narrow support limits must not block ordinary publication solely to improve identity evidence.
@@ -201,10 +207,13 @@ Unknown push outcomes use [publication recovery](publication-recovery.md).
 
 Use GitHub CLI or an available native GitHub connector with equivalent controls.
 Always specify repository and exact PR identity; do not rely on current-branch inference.
-Prepare the complete PR title/body and final integration message before external writes. Use structured tool arguments or a UTF-8 body file, never shell interpolation of commit/provider content.
+Prepare the complete PR title/body and final integration message before external writes.
+Use structured tool arguments or a UTF-8 body file, never shell interpolation of commit/provider content.
 Attach the created PR to the host task when that capability is available.
 
-1. Read existing PRs for the exact base/head repository and branch pair, including closed and merged states. Reuse the task-owned open PR only when its head SHA and scope match. A closed/merged PR is not permission to create another.
+1. Read existing PRs for the exact base/head repository and branch pair, including closed and merged states.
+   Reuse the task-owned open PR only when its head SHA and scope match.
+   A closed/merged PR is not permission to create another.
 2. Create the PR only with existing authorization.
    Record its number/URL, repository identities, base/head refs and reviewed head SHA in task evidence.
 3. Inspect actual required checks, approvals, unresolved conversations and mergeability on that head.

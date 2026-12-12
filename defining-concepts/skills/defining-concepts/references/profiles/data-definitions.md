@@ -37,7 +37,8 @@ Treat the official ISO product page as edition and lifecycle evidence, and an au
 Record ISO/IEC 11179-4:2004, Edition 2, and the exact clauses applied.
 The official page describes Part 4 as covering semantic requirements and recommendations for definitions of data, metadata, data elements, and related data constructs, not formatting rules for every concept.
 
-Use ISO/IEC 11179-5:2015, Edition 3, only for naming concepts, data element concepts, conceptual domains, data elements, and value domains in metadata registries. Its official lifecycle page was at stage 90.92, to be revised, with ISO/IEC DIS 11179-5 under development when reviewed on 2026-08-29; do not silently substitute the draft for the published edition.
+Use ISO/IEC 11179-5:2015, Edition 3, only for naming concepts, data element concepts, conceptual domains, data elements, and value domains in metadata registries.
+Its official lifecycle page was at stage 90.92, to be revised, with ISO/IEC DIS 11179-5 under development when reviewed on 2026-08-29; do not silently substitute the draft for the published edition.
 
 Supplement standards rules with directly retrieved domain, registry, neighboring-concept, value-domain, and representation evidence.
 A registry candidate establishes only what its retrieved record and version support.

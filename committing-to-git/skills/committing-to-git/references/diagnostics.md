@@ -146,7 +146,8 @@ Encoded result output is limited to 192 KiB per invocation.
 Diagnostic explanation strings are limited to 4,096 UTF-8 bytes.
 Detail projection uses at most 512 nodes, eight nesting levels and 64 properties per object.
 Cycles, unsupported values and limit omissions are explicitly marked.
-Detail/warning lists have at most 32 entries. Recovery has at most 32 required inputs, eight commands, 128 arguments per command, and 4,096 UTF-8 bytes per input/argument.
+Detail/warning lists have at most 32 entries.
+Recovery has at most 32 required inputs, eight commands, 128 arguments per command, and 4,096 UTF-8 bytes per input/argument.
 Arguments cannot contain NUL.
 
 The shared layer performs no repository inspection, mutation, cleanup or retries.
